@@ -11,8 +11,17 @@ config_version=5
 [application]
 
 config/name="battle game"
+run/main_scene="uid://c8bd8ofmqf3dm"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[display]
+
+window/stretch/mode="canvas_items"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 
 [rendering]
 
