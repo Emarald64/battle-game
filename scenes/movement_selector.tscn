@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://cdi0s0mfxx1hd"]
+
+[ext_resource type="Texture2D" uid="uid://beuttkv8n81tq" path="res://assets/tilemap.png" id="1_lny1k"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_quame"]
+atlas = ExtResource("1_lny1k")
+region = Rect2(119, 51, 16, 16)
+
+[node name="Movement selector" type="Button"]
+offset_right = 32.0
+offset_bottom = 32.0
+flat = true
+
+[node name="TextureRect" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_quame")
